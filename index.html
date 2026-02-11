@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-left">💱 <span>CurrencyX</span></div>
+  <div class="nav-right">
+    <a href="home.html">Home</a>
+    <a href="index.html">Converter</a>
+  </div>
+</nav>
+
+
+
+  <div class="page-container">
+
+    <div class="content-wrapper">
+      <div class="card" role="main">
+    <h1>Currency Converter</h1>
+
+    <label for="from">From</label>
+    <select id="from">
+      <option>USD</option>
+      <option>EUR</option>
+      <option>INR</option>
+      <option>GBP</option>
+      <option>JPY</option>
+      <option>AUD</option>
+      <option>CAD</option>
+      <option>SGD</option>
+    </select>
+
+    <label for="to">To</label>
+    <select id="to">
+      <option>INR</option>
+      <option>USD</option>
+      <option>EUR</option>
+      <option>GBP</option>
+      <option>JPY</option>
+      <option>AUD</option>
+      <option>CAD</option>
+      <option>SGD</option>
+    </select>
+
+    <label for="amount">Amount</label>
+    <div class="row">
+      <input id="amount" type="number" step="any" min="0" value="10" />
+    </div>
+
+    <button id="convertBtn">Convert</button>
+
+    <div id="status" class="small"></div>
+    <div id="result" class="result" style="display:none;"></div>
+    <div id="errorBox" class="error" style="display:none;"></div>
+
+  </div>
+      
+    </div>
+
+    <footer class="footer">
+      © 2024 Currency Converter System | Developed by GK.
+    </footer>
+
+  </div>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
